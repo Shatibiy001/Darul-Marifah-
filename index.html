@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Darul Marifah Islamic Foundation — Qur'anic Education Worldwide</title>
+<meta name="description" content="Combining traditional Madrasah scholarship with modern E-Learning — bringing certified Qur'anic education to every home, worldwide."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet"/>
+
+<style>
+/* =============================================
+   DARUL MARIFAH ISLAMIC FOUNDATION
+   Single-File Premium Landing Page
+   Navy #0B1A2E | Gold #C9A84C | White #FFFFFF
+   Blue accent #1A5F9E | White uniform accent
+   ============================================= */
+
+:root {
+  --navy:        #0B1A2E;
+  --navy2:       #132540;
+  --navy3:       #1a3a5c;
+  --blue:        #1A5F9E;
+  --blue-light:  #2980c4;
+  --gold:        #C9A84C;
+  --gold2:       #e2c06a;
+  --gold-pale:   #f6edcf;
+  --white:       #ffffff;
+  --offwhite:    #f7f5ef;
+  --text:        #1c2b3a;
+  --textmid:     #4a5a6a;
+  --textlight:   #8a9aaa;
+  --border:      rgba(201,168,76,0.22);
+  --sh-sm:       0 4px 24px rgba(11,26,46,0.09);
+  --sh-md:       0 10px 44px rgba(11,26,46,0.15);
+  --sh-lg:       0 24px 72px rgba(11,26,46,0.22);
+  --r:           12px;
+  --r2:          20px;
+  --ease:        0.36s cubic-bezier(0.4,0,0.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Lato',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;line-height:1.7}
+img{max-width:100%;display:block;object-fit:cover}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+input,select,textarea,button{font-family:'Lato',sans-serif}
+
+/* ===== LOADER ===== */
+#loader{
+  position:fixed;inset:0;background:var(--navy);z-index:9999;
+  display:flex;align-items:center;justify-content:center;
+  transition:opacity .6s ease,visibility .6s ease;
+}
+#loader.hide{opacity:0;visibility:hidden;pointer-events:none}
+.ld-inner{text-align:center}
+.ld-arabic{font-family:'Amiri',serif;font-size:clamp(1.1rem,3vw,1.8rem);color:var(--gold);letter-spacing:.06em;margin-bottom:10px}
+.ld-name{font-family:'Cormorant Garamond',serif;font-size:clamp(.8rem,2vw,1.05rem);color:rgba(255,255,255,.5);letter-spacing:.18em;text-transform:uppercase;margin-bottom:28px}
+.ld-bar{width:220px;height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden;margin:0 auto}
+.ld-fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .04s linear}
+
+/* ===== LIGHTBOX ===== */
+#lightbox{
+  position:fixed;inset:0;background:rgba(5,10,20,.97);z-index:9990;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;
+}
+#lightbox.on{opacity:1;visibility:visible}
+.lb-img-wrap{text-align:center;max-width:90vw}
+#lbImg{max-width:90vw;max-height:80vh;border-radius:var(--r);box-shadow:0 0 100px rgba(0,0,0,.8)}
+#lbImg{transition:opacity .15s ease}
+#lbCap{margin-top:14px;color:rgba(255,255,255,.55);font-size:.88rem;font-style:italic}
+.lb-close{position:fixed;top:18px;right:22px;background:rgba(255,255,255,.1);border:none;color:#fff;font-size:1.1rem;width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.lb-close:hover{background:rgba(255,255,255,.22)}
+.lb-prev,.lb-next{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.08);border:none;color:#fff;font-size:2.6rem;width:50px;height:50px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.lb-prev{left:18px}.lb-next{right:18px}
+.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.18)}
+
+/* ===== CONTAINER ===== */
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.sec{padding:96px 0}
+
+/* ===== COMMON TYPOGRAPHY ===== */
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,4vw,2.9rem);font-weight:600;line-height:1.2;color:var(--navy);margin-bottom:16px}
+.h2 em{font-style:italic;color:var(--gold)}
+.h2.lite{color:var(--white)}
+.sec-desc{font-size:1.02rem;color:var(--textmid);max-width:560px}
+.sec-desc.lite{color:rgba(255,255,255,.65)}
+.sec-hd{text-align:center;margin-bottom:58px}
+.sec-hd .sec-desc{margin:0 auto}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:6px;font-size:.88rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;border:none;transition:var(--ease);position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.1);opacity:0;transition:opacity .2s}
+.btn:hover::after{opacity:1}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);box-shadow:0 4px 22px rgba(201,168,76,.38)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(201,168,76,.5)}
+.btn-white{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}
+.btn-white:hover{border-color:var(--white);background:rgba(255,255,255,.08);transform:translateY(-2px)}
+.btn-navy{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.btn-navy:hover{background:var(--navy);color:var(--white);transform:translateY(-2px)}
+.btn-blue{background:linear-gradient(135deg,var(--blue),var(--blue-light));color:var(--white);box-shadow:0 4px 20px rgba(26,95,158,.38)}
+.btn-blue:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(26,95,158,.5)}
+.btn-lg{padding:16px 36px;font-size:.94rem}
+.btn-full{width:100%;justify-content:center}
+
+/* ===== NAVBAR ===== */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background .4s,box-shadow .4s}
+.navbar.stuck{background:var(--navy);box-shadow:0 2px 30px rgba(0,0,0,.32)}
+.nav-in{max-width:1180px;margin:0 auto;padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.logo-hex svg{width:36px;height:36px}
+.logo-words{display:flex;flex-direction:column;line-height:1}
+.logo-ar{font-family:'Amiri',serif;font-size:.98rem;color:var(--gold)}
+.logo-en{font-family:'Cormorant Garamond',serif;font-size:.78rem;color:rgba(255,255,255,.8);letter-spacing:.1em}
+.nav-ul{display:flex;align-items:center;gap:34px}
+.nav-ul a{font-size:.78rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.78);transition:color .2s;position:relative}
+.nav-ul a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--gold);transition:width .3s}
+.nav-ul a:hover{color:#fff}
+.nav-ul a:hover::after{width:100%}
+.nav-enroll{background:linear-gradient(135deg,var(--gold),var(--gold2))!important;color:var(--navy)!important;padding:8px 20px;border-radius:5px}
+.nav-enroll::after{display:none!important}
+.nav-enroll:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(201,168,76,.4)}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hbg span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:var(--ease)}
+.hbg.on span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hbg.on span:nth-child(2){opacity:0}
+.hbg.on span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{display:none;flex-direction:column;background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding:10px 0 18px}
+.mob-menu.on{display:flex}
+.mob-a{padding:11px 26px;font-size:.85rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.75);transition:color .2s}
+.mob-a:hover{color:var(--gold)}
+.mob-enroll{margin:10px 26px 0;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy)!important;text-align:center;border-radius:6px;padding:11px}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--navy);overflow:hidden}
+.hero-geo{position:absolute;inset:0;overflow:hidden}
+.hero-geo svg{position:absolute;width:110%;height:110%;top:-5%;left:-5%;animation:gSpin 70s linear infinite;transform-origin:center;opacity:.7}
+@keyframes gSpin{to{transform:rotate(360deg)}}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(135deg,rgba(11,26,46,.93) 0%,rgba(11,26,46,.78) 55%,rgba(26,63,92,.88) 100%)}
+/* White & blue uniform colour strips at bottom of hero */
+.hero-stripe{position:absolute;bottom:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--white) 0%,var(--white) 50%,var(--blue) 50%,var(--blue) 100%);opacity:.5}
+.hero-body{position:relative;z-index:2;text-align:center;padding:130px 24px 90px;max-width:920px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.28);color:var(--gold2);font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 18px;border-radius:30px;margin-bottom:26px}
+.hero-dot{width:8px;height:8px;background:#4ade80;border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.35)}}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,7vw,5.4rem);font-weight:600;line-height:1.1;color:#fff;margin-bottom:20px}
+.hero-h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:clamp(.95rem,2vw,1.2rem);color:rgba(255,255,255,.82);margin-bottom:12px;font-weight:300}
+.hero-slogan{font-size:clamp(.82rem,1.4vw,.96rem);color:rgba(255,255,255,.46);margin-bottom:40px;line-height:1.9}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:58px}
+.hero-stats{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}
+.s-item{display:flex;flex-direction:column;align-items:center;padding:0 30px}
+.s-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:700;color:var(--gold);line-height:1}
+.s-suf{font-size:1.3rem;color:var(--gold);font-weight:700;vertical-align:top;margin-top:5px}
+.s-lbl{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.44);margin-top:4px}
+.s-div{width:1px;height:38px;background:rgba(255,255,255,.14)}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;z-index:2}
+.scroll-hint span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.28)}
+.scroll-line{width:1px;height:46px;background:linear-gradient(to bottom,rgba(255,255,255,.38),transparent);animation:scrollAnim 2.2s ease-in-out infinite}
+@keyframes scrollAnim{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ===== TRUST BAR ===== */
+.trust-bar{background:var(--white);border-bottom:1px solid rgba(11,26,46,.07);padding:26px 0;box-shadow:var(--sh-sm)}
+.trust-grid{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.trust-it{display:flex;align-items:center;gap:9px;padding:10px 24px;font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--navy);border-right:1px solid rgba(11,26,46,.09)}
+.trust-it:last-child{border-right:none}
+.trust-it svg{width:18px;height:18px;stroke:var(--gold);flex-shrink:0}
+
+/* ===== ABOUT ===== */
+.about{background:var(--offwhite)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-vis{position:relative}
+.about-frame{border-radius:var(--r2);overflow:hidden;box-shadow:var(--sh-lg);position:relative}
+.about-frame::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,rgba(11,26,46,.35));z-index:1}
+.about-frame img{width:100%;height:480px}
+.about-bdg{position:absolute;bottom:22px;right:-22px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);padding:18px 22px;border-radius:var(--r);box-shadow:var(--sh-md);z-index:2;text-align:center}
+.bdg-big{display:block;font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:700;line-height:1}
+.bdg-sm{display:block;font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-top:4px;opacity:.75}
+.geo-float{position:absolute;top:-28px;left:-28px;width:72px;height:72px;opacity:.38;animation:flt 6s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(8deg)}}
+.about-txt .tag{margin-top:0}
+.body-p{font-size:1rem;color:var(--textmid);margin-bottom:14px;line-height:1.8}
+.chk-list{margin-top:24px;display:flex;flex-direction:column;gap:11px}
+.chk-row{display:flex;align-items:flex-start;gap:11px}
+.chk-ico{width:21px;height:21px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:900;flex-shrink:0;margin-top:2px}
+.chk-row span{font-size:.94rem;color:var(--textmid)}
+
+/* ===== PROGRAMME SCHEDULE ===== */
+.schedule{background:var(--navy);position:relative;overflow:hidden}
+.schedule-geo{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='45,4 86,24 86,66 45,86 4,66 4,24' fill='none' stroke='rgba(201,168,76,0.06)' stroke-width='1'/%3E%3C/svg%3E");background-size:90px 90px}
+.schedule .tag{color:var(--gold)}
+.schedule .h2{color:var(--white)}
+.schedule .sec-desc{color:rgba(255,255,255,.6)}
+.sched-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.sched-card{background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.18);border-radius:var(--r2);padding:36px 28px;transition:var(--ease)}
+.sched-card:hover{background:rgba(255,255,255,.09);border-color:rgba(201,168,76,.38);transform:translateY(-4px)}
+.sched-card.featured{background:linear-gradient(135deg,rgba(201,168,76,.18),rgba(201,168,76,.08));border-color:var(--gold)}
+.sched-day{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--gold);margin-bottom:8px}
+.sched-time{font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:6px}
+.sched-note{font-size:.85rem;color:rgba(255,255,255,.5);line-height:1.6}
+.sched-ico{width:42px;height:42px;margin-bottom:18px}
+.sched-ico svg{width:100%;height:100%}
+
+/* ===== GALLERY ===== */
+.gallery{background:var(--white)}
+.gtabs{display:flex;gap:8px;justify-content:center;margin-bottom:38px}
+.gtab{padding:10px 26px;border-radius:30px;border:1.5px solid var(--border);background:transparent;font-family:'Lato',sans-serif;font-size:.84rem;font-weight:700;color:var(--textmid);cursor:pointer;transition:var(--ease);letter-spacing:.06em}
+.gtab.on,.gtab:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* Masonry-style photo grid */
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,240px);gap:14px}
+.g-item{position:relative;border-radius:var(--r);overflow:hidden;cursor:pointer;background:var(--navy-light, #1a3a5c)}
+.g-item img{width:100%;height:100%;transition:transform .5s ease}
+.g-item:hover img{transform:scale(1.07)}
+/* Layout overrides */
+.g-item:nth-child(1){grid-row:span 2}           /* tall left */
+.g-item:nth-child(5){grid-column:span 2}         /* wide bottom-right */
+.g-ov{position:absolute;inset:0;background:rgba(11,26,46,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;opacity:0;transition:opacity .3s}
+.g-item:hover .g-ov{opacity:1}
+.g-ov svg{width:26px;height:26px}
+.g-ov span{color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+/* fallback for missing images - show navy block with label */
+.g-item .img-label{display:none;position:absolute;inset:0;align-items:center;justify-content:center;background:var(--navy2);color:rgba(255,255,255,.3);font-size:.75rem;text-align:center;padding:10px;font-style:italic}
+.g-item.no-img .img-label{display:flex}
+.g-item.no-img img{display:none}
+
+.vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hidden{display:none!important}
+.vid-card{border-radius:var(--r);overflow:hidden;background:var(--white);box-shadow:var(--sh-sm);border:1px solid rgba(11,26,46,.07);transition:var(--ease)}
+.vid-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.vid-thumb{position:relative;overflow:hidden}
+.vid-thumb img{width:100%;height:200px;transition:transform .4s}
+.vid-card:hover .vid-thumb img{transform:scale(1.05)}
+.vid-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;background:rgba(201,168,76,.92);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .3s,background .3s}
+.vid-play svg{width:18px;height:18px;margin-left:3px}
+.vid-card:hover .vid-play{transform:translate(-50%,-50%) scale(1.12);background:var(--gold)}
+.vid-badge{position:absolute;top:10px;left:10px;background:var(--navy);color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:4px}
+.vid-body{padding:18px}
+.vid-body h4{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+.vid-body p{font-size:.86rem;color:var(--textmid);margin-bottom:10px}
+.vid-dur{font-size:.76rem;color:var(--gold);font-weight:700}
+
+/* ===== COURSES ===== */
+.courses{background:var(--navy);position:relative;overflow:hidden}
+.courses-geo{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='50,4 96,27 96,73 50,96 4,73 4,27' fill='none' stroke='rgba(26,95,158,0.12)' stroke-width='1'/%3E%3Cpolygon points='50,15 85,33 85,67 50,85 15,67 15,33' fill='none' stroke='rgba(201,168,76,0.06)' stroke-width='.6'/%3E%3C/svg%3E");background-size:100px 100px}
+.courses .tag{color:var(--gold)}
+.courses .h2{color:#fff}
+.courses .sec-desc{color:rgba(255,255,255,.58)}
+.courses-grid{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.c-card{position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.14);border-radius:var(--r2);padding:32px 24px;transition:var(--ease)}
+.c-card:hover{background:rgba(255,255,255,.08);border-color:rgba(201,168,76,.32);transform:translateY(-4px)}
+.c-card.pop{background:linear-gradient(135deg,var(--gold),var(--gold2));border-color:var(--gold)}
+.c-card.pop:hover{transform:translateY(-6px)}
+.pop-tag{position:absolute;top:-1px;right:18px;background:var(--navy);color:var(--gold);font-size:.62rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:0 0 8px 8px}
+.c-ico{width:50px;height:50px;margin-bottom:20px}
+.c-ico svg{width:100%;height:100%}
+.c-card h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;color:#fff;margin-bottom:9px}
+.c-card.pop h3{color:var(--navy)}
+.c-card p{font-size:.86rem;color:rgba(255,255,255,.58);margin-bottom:18px;line-height:1.7}
+.c-card.pop p{color:rgba(11,26,46,.68)}
+.c-card ul{display:flex;flex-direction:column;gap:7px;margin-bottom:24px}
+.c-card ul li{font-size:.82rem;color:rgba(255,255,255,.65);padding-left:16px;position:relative}
+.c-card ul li::before{content:'✓';position:absolute;left:0;color:var(--gold);font-size:.68rem;font-weight:900}
+.c-card.pop ul li{color:rgba(11,26,46,.72)}
+.c-card.pop ul li::before{color:var(--navy)}
+.c-link{font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);transition:color .2s}
+.c-link:hover{color:var(--gold2)}
+.c-card.pop .c-link{color:var(--navy)}
+
+/* ===== PRICING ===== */
+.pricing{background:var(--offwhite)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.p-card{background:#fff;border-radius:var(--r2);padding:38px 30px;box-shadow:var(--sh-sm);border:1px solid rgba(11,26,46,.07);position:relative;transition:var(--ease)}
+.p-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.p-card.pop{background:var(--navy);border-color:transparent;box-shadow:var(--sh-lg);transform:scale(1.04)}
+.p-card.pop:hover{transform:scale(1.04) translateY(-4px)}
+.p-pop-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-size:.63rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:5px 18px;border-radius:20px;white-space:nowrap}
+.p-top h3{font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:600;color:var(--navy);margin-bottom:3px}
+.p-card.pop .p-top h3{color:#fff}
+.p-top p{font-size:.78rem;color:var(--textmid);text-transform:uppercase;letter-spacing:.09em;margin-bottom:22px}
+.p-card.pop .p-top p{color:rgba(255,255,255,.45)}
+.p-amount{display:flex;align-items:flex-start;gap:2px;margin-bottom:26px;padding-bottom:26px;border-bottom:1px solid rgba(11,26,46,.09)}
+.p-card.pop .p-amount{border-bottom-color:rgba(255,255,255,.1)}
+.p-cur{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);margin-top:7px;font-weight:600}
+.p-amt{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--navy);line-height:1}
+.p-card.pop .p-amt{color:#fff}
+.p-per{font-size:.78rem;color:var(--textlight);align-self:flex-end;margin-bottom:6px}
+.p-list{display:flex;flex-direction:column;gap:11px;margin-bottom:30px}
+.p-list li{font-size:.88rem;padding-left:22px;position:relative;color:var(--textmid)}
+.p-card.pop .p-list li{color:rgba(255,255,255,.72)}
+.p-list li.y::before{content:'✓';position:absolute;left:0;color:#22c55e;font-weight:700;font-size:.78rem}
+.p-list li.n{opacity:.38;text-decoration:line-through}
+.p-list li.n::before{content:'✗';position:absolute;left:0;color:var(--textlight);font-size:.78rem}
+.price-note{text-align:center;font-size:.89rem;color:var(--textmid);margin-top:38px;padding:17px 22px;background:#fff;border-radius:var(--r);border:1px dashed var(--border)}
+
+/* ===== PAYMENT ===== */
+.payment{background:var(--navy);position:relative;overflow:hidden}
+.pay-geo{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='40,4 76,22 76,58 40,76 4,58 4,22' fill='none' stroke='rgba(26,95,158,0.1)' stroke-width='1'/%3E%3C/svg%3E");background-size:80px 80px}
+.payment .tag{color:var(--gold)}
+.steps-row{display:flex;align-items:flex-start;justify-content:center;flex-wrap:wrap;margin-bottom:56px;gap:4px}
+.step-box{flex:1;min-width:180px;max-width:250px;text-align:center;padding:0 18px}
+.step-n{font-family:'Cormorant Garamond',serif;font-size:3.4rem;font-weight:700;color:rgba(201,168,76,.18);line-height:1;margin-bottom:10px}
+.step-box h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#fff;margin-bottom:7px}
+.step-box p{font-size:.86rem;color:rgba(255,255,255,.48);line-height:1.7}
+.step-arr{font-size:2.2rem;color:rgba(201,168,76,.28);align-self:flex-start;margin-top:38px;padding:0 6px}
+.bank-box{max-width:680px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.24);border-radius:var(--r2);overflow:hidden}
+.bank-top{display:flex;align-items:center;gap:11px;background:rgba(201,168,76,.08);padding:19px 30px;border-bottom:1px solid rgba(201,168,76,.14)}
+.bank-top svg{width:20px;height:20px}
+.bank-top span{font-family:'Cormorant Garamond',serif;font-size:1.08rem;color:#fff;letter-spacing:.05em}
+.bank-rows{padding:26px 30px;display:flex;flex-direction:column;gap:16px}
+.b-row{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.06)}
+.b-row:last-child{border-bottom:none;padding-bottom:0}
+.b-lbl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.38)}
+.b-val{font-size:.98rem;font-weight:700;color:#fff}
+.b-acct{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold);letter-spacing:.1em}
+.b-num-wrap{display:flex;align-items:center;gap:12px}
+.copy-btn{display:flex;align-items:center;gap:5px;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.28);color:var(--gold);padding:6px 13px;border-radius:6px;font-size:.76rem;font-weight:700;letter-spacing:.06em;cursor:pointer;transition:var(--ease);font-family:'Lato',sans-serif}
+.copy-btn:hover{background:rgba(201,168,76,.22)}
+.copy-btn.done{background:rgba(34,197,94,.13);border-color:rgba(34,197,94,.35);color:#4ade80}
+.bank-note{padding:15px 30px;background:rgba(255,200,0,.06);border-top:1px solid rgba(201,168,76,.1);font-size:.86rem;color:rgba(255,255,255,.55)}
+.paid-btn{display:flex;margin:22px 30px 28px;justify-content:center;font-size:.92rem;padding:15px}
+
+/* ===== CONFIRM FORM ===== */
+.confirm{background:var(--offwhite)}
+.form-box{max-width:750px;margin:0 auto;background:#fff;border-radius:var(--r2);box-shadow:var(--sh-md);padding:50px;border:1px solid rgba(11,26,46,.06)}
+.f-success{text-align:center;padding:36px 18px}
+.f-success-ico{margin:0 auto 22px;width:76px;height:76px}
+.f-success-ico svg{width:100%;height:100%}
+.f-success h3{font-family:'Cormorant Garamond',serif;font-size:1.95rem;color:var(--navy);margin-bottom:12px}
+.f-success p{font-size:.97rem;color:var(--textmid);margin-bottom:10px}
+.f-success .dua{font-family:'Amiri',serif;font-size:1.08rem;color:var(--gold)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.fg{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.fg label{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.fg input,.fg select,.fg textarea{padding:12px 15px;border:1.5px solid rgba(11,26,46,.13);border-radius:8px;font-size:.94rem;color:var(--text);background:#fff;transition:border-color .2s;outline:none;width:100%}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.1)}
+.fg input.err,.fg select.err{border-color:#ef4444}
+.ferr{font-size:.76rem;color:#ef4444;min-height:17px}
+.upload-zone{border:2px dashed rgba(11,26,46,.16);border-radius:10px;padding:30px;text-align:center;cursor:pointer;transition:border-color .2s,background .2s;position:relative;overflow:hidden}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--gold);background:rgba(201,168,76,.03)}
+.upload-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.up-ui{display:flex;flex-direction:column;align-items:center;gap:7px;pointer-events:none}
+.up-ui svg{width:34px;height:34px}
+.up-ui span{font-size:.93rem;color:var(--textmid)}
+.up-ui small{font-size:.76rem;color:var(--textlight)}
+.up-done{display:flex;align-items:center;justify-content:center;gap:8px;pointer-events:none}
+.up-done svg{width:22px;height:22px}
+.up-done span{font-size:.9rem;color:var(--navy);font-weight:600}
+.sub-btn{width:100%;justify-content:center;font-size:.98rem;padding:16px;margin-top:6px}
+.spin{width:16px;height:16px;border:2px solid rgba(11,26,46,.2);border-top-color:var(--navy);border-radius:50%;animation:sp .7s linear infinite;margin-left:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* ===== TESTIMONIALS ===== */
+.testi{background:var(--offwhite)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.t-card{background:#fff;border-radius:var(--r2);padding:30px;box-shadow:var(--sh-sm);border:1px solid rgba(11,26,46,.06);transition:var(--ease)}
+.t-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.t-card.dk{background:var(--navy);border-color:transparent}
+.t-card.dk p,.t-card.dk strong{color:#fff!important}
+.stars{color:var(--gold);font-size:.95rem;margin-bottom:14px;letter-spacing:2px}
+.t-card p{font-size:.91rem;color:var(--textmid);line-height:1.82;margin-bottom:22px;font-style:italic}
+.t-auth{display:flex;align-items:center;gap:11px}
+.t-av{width:42px;height:42px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:900;flex-shrink:0}
+.t-card.blue-av .t-av{background:linear-gradient(135deg,var(--blue),var(--blue-light));color:#fff}
+.t-auth strong{display:block;font-size:.88rem;color:var(--navy)}
+.t-card.dk .t-auth strong{color:#fff}
+.t-auth span{font-size:.76rem;color:var(--textlight)}
+.t-card.dk .t-auth span{color:rgba(255,255,255,.42)}
+
+/* ===== LEADERSHIP ===== */
+.leaders{background:var(--navy);overflow:hidden;position:relative}
+.leaders-geo{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='110' height='110' viewBox='0 0 110 110' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='55,4 106,30 106,80 55,106 4,80 4,30' fill='none' stroke='rgba(26,95,158,0.1)' stroke-width='1'/%3E%3C/svg%3E");background-size:110px 110px}
+.leaders .tag{color:var(--gold)}
+.leaders .h2{color:#fff}
+.ldr-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;position:relative;max-width:760px;margin:0 auto}
+.ldr-card{background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);border-radius:var(--r2);padding:38px 32px;text-align:center;transition:var(--ease)}
+.ldr-card:hover{background:rgba(255,255,255,.08);border-color:rgba(201,168,76,.38)}
+.ldr-medal{width:60px;height:60px;margin:0 auto 16px;background:rgba(201,168,76,.1);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ldr-medal svg{width:30px;height:30px}
+.ldr-card h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:#fff;margin-bottom:5px}
+.ldr-card .ldr-title{font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.ldr-card p{font-size:.87rem;color:rgba(255,255,255,.52);line-height:1.75}
+.ldr-rip{display:inline-block;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.4);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-top:10px}
+
+/* ===== FINAL CTA ===== */
+.final-cta{background:var(--navy);padding:112px 0;text-align:center;position:relative;overflow:hidden}
+.cta-geo{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='60,4 116,32 116,88 60,116 4,88 4,32' fill='none' stroke='rgba(201,168,76,0.06)' stroke-width='1'/%3E%3C/svg%3E");background-size:120px 120px}
+/* White & blue uniform stripe top of CTA */
+.cta-stripe{position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 50%,var(--white) 50%,var(--white) 100%);opacity:.4}
+.cta-inner{position:relative;z-index:2}
+.cta-ar{font-family:'Amiri',serif;font-size:clamp(1.3rem,3vw,2.1rem);color:var(--gold);margin-bottom:8px;line-height:1.7}
+.cta-tr{font-size:.86rem;color:rgba(255,255,255,.38);margin-bottom:34px;font-style:italic}
+.cta-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,5vw,3.6rem);color:#fff;font-weight:600;margin-bottom:14px}
+.cta-sub{font-size:.98rem;color:rgba(255,255,255,.55);margin-bottom:42px;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ===== CONTACT / LOCATION ===== */
+.contact{background:var(--offwhite)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact-info h3{font-family:'Cormorant Garamond',serif;font-size:1.65rem;color:var(--navy);margin-bottom:22px}
+.c-item{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.c-item svg{width:20px;height:20px;stroke:var(--gold);flex-shrink:0;margin-top:2px}
+.c-item-text strong{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:3px}
+.c-item-text span{font-size:.94rem;color:var(--textmid);line-height:1.7}
+.map-placeholder{background:var(--navy2);border-radius:var(--r2);height:320px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:var(--sh-md)}
+.map-placeholder::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='30,3 57,16 57,44 30,57 3,44 3,16' fill='none' stroke='rgba(201,168,76,0.08)' stroke-width='1'/%3E%3C/svg%3E");background-size:60px 60px}
+.map-inner{position:relative;z-index:1;text-align:center;color:rgba(255,255,255,.5)}
+.map-inner svg{width:48px;height:48px;stroke:var(--gold);margin-bottom:14px;opacity:.7}
+.map-inner p{font-size:.88rem;line-height:1.7}
+.map-inner strong{display:block;color:rgba(255,255,255,.8);font-size:1rem;margin-bottom:6px}
+
+/* ===== FOOTER ===== */
+.footer{background:#060e1a;padding:64px 0 28px;border-top:1px solid rgba(201,168,76,.14)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:44px;margin-bottom:48px}
+.f-brand-logo{margin-bottom:14px}
+.f-ar{display:block;font-family:'Amiri',serif;font-size:1.4rem;color:var(--gold);margin-bottom:4px}
+.f-en{font-family:'Cormorant Garamond',serif;font-size:1rem;color:rgba(255,255,255,.8)}
+.f-brand p{font-size:.86rem;color:rgba(255,255,255,.38);line-height:1.8}
+.f-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;color:#fff;margin-bottom:16px;letter-spacing:.05em}
+.f-col ul{display:flex;flex-direction:column;gap:9px}
+.f-col ul li{font-size:.84rem;color:rgba(255,255,255,.38)}
+.f-col ul li a{color:rgba(255,255,255,.38);transition:color .2s}
+.f-col ul li a:hover{color:var(--gold)}
+.f-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px}
+.f-bottom p{font-size:.78rem;color:rgba(255,255,255,.22)}
+.f-dua{font-family:'Amiri',serif;font-size:.88rem;color:rgba(201,168,76,.44)!important}
+/* Uniform colours in footer */
+.f-uniform{display:inline-flex;gap:6px;align-items:center;margin-top:10px}
+.u-white{width:16px;height:16px;background:#fff;border-radius:3px;border:1px solid rgba(0,0,0,.1)}
+.u-blue{width:16px;height:16px;background:var(--blue);border-radius:3px}
+
+/* ===== WHATSAPP FLOAT ===== */
+.wa{position:fixed;bottom:28px;right:28px;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 22px rgba(37,211,102,.48);z-index:999;transition:transform .3s,box-shadow .3s}
+.wa:hover{transform:scale(1.1);box-shadow:0 8px 30px rgba(37,211,102,.6)}
+.wa svg{width:28px;height:28px}
+.wa-ring{position:absolute;inset:-4px;border:2px solid rgba(37,211,102,.4);border-radius:50%;animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.55);opacity:0}}
+.wa-tip{position:absolute;right:64px;background:var(--navy);color:#fff;font-size:.75rem;font-weight:700;padding:6px 11px;border-radius:6px;white-space:nowrap;opacity:0;transition:opacity .2s;pointer-events:none}
+.wa:hover .wa-tip{opacity:1}
+
+/* ===== REVEAL ANIMATION ===== */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:translateY(0)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1060px){
+  .courses-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{gap:46px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  .nav-ul{display:none}
+  .hbg{display:flex}
+  .about-grid{grid-template-columns:1fr}
+  .about-vis{max-width:500px;margin:0 auto}
+  .about-bdg{right:14px}
+  .t-grid{grid-template-columns:1fr 1fr}
+  .price-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  .p-card.pop{transform:none}
+  .p-card.pop:hover{transform:translateY(-4px)}
+  .sched-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .ldr-grid{grid-template-columns:1fr 1fr;max-width:100%}
+  .trust-it{border-right:none;padding:9px 14px}
+  .photo-grid{grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto}
+  .g-item:nth-child(1){grid-row:auto}
+  .g-item:nth-child(5){grid-column:auto}
+}
+@media(max-width:640px){
+  .sec{padding:68px 0}
+  .courses-grid{grid-template-columns:1fr}
+  .photo-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .vid-grid{grid-template-columns:1fr}
+  .t-grid{grid-template-columns:1fr}
+  .sched-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .f-bottom{flex-direction:column;align-items:flex-start}
+  .steps-row{flex-direction:column;align-items:center}
+  .step-arr{transform:rotate(90deg);margin:0}
+  .f-row{grid-template-columns:1fr}
+  .form-box{padding:30px 20px}
+  .hero-stats{gap:4px}
+  .s-item{padding:0 14px}
+  .ldr-grid{grid-template-columns:1fr}
+  .hero-h1{font-size:2.5rem}
+  .hero-btns,.cta-btns{flex-direction:column;align-items:center}
+  .s-div{display:none}
+  .hero-stats{gap:16px}
+}
+@media(max-width:440px){
+  .photo-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div id="loader">
+  <div class="ld-inner">
+    <div class="ld-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="ld-name">Darul Marifah Islamic Foundation</div>
+    <div class="ld-bar"><div class="ld-fill" id="ldFill"></div></div>
+  </div>
+</div>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div id="lightbox">
+  <button class="lb-close" id="lbClose">✕</button>
+  <button class="lb-prev" id="lbPrev">‹</button>
+  <button class="lb-next" id="lbNext">›</button>
+  <div class="lb-img-wrap">
+    <img id="lbImg" src="" alt=""/>
+    <div id="lbCap" class="lightbox-caption"></div>
+  </div>
+</div>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-in">
+    <a href="#" class="nav-logo">
+      <div class="logo-hex">
+        <svg viewBox="0 0 40 40" fill="none">
+          <polygon points="20,2 38,11 38,29 20,38 2,29 2,11" stroke="#C9A84C" stroke-width="1.4" fill="none"/>
+          <polygon points="20,8 32,14.5 32,25.5 20,32 8,25.5 8,14.5" stroke="#C9A84C" stroke-width=".7" opacity=".45" fill="none"/>
+          <circle cx="20" cy="20" r="3.5" fill="#C9A84C" opacity=".9"/>
+        </svg>
+      </div>
+      <div class="logo-words">
+        <span class="logo-ar">دار المعرفة</span>
+        <span class="logo-en">Darul Marifah Islamic Foundation</span>
+      </div>
+    </a>
+    <ul class="nav-ul">
+      <li><a href="#about">About</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#payment" class="nav-enroll">Enroll Now</a></li>
+    </ul>
+    <button class="hbg" id="hbg" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mob-menu" id="mobMenu">
+    <a href="#about" class="mob-a">About</a>
+    <a href="#schedule" class="mob-a">Schedule</a>
+    <a href="#courses" class="mob-a">Courses</a>
+    <a href="#gallery" class="mob-a">Gallery</a>
+    <a href="#pricing" class="mob-a">Pricing</a>
+    <a href="#contact" class="mob-a">Contact</a>
+    <a href="#payment" class="mob-a mob-enroll">Enroll Now</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section id="hero" class="hero">
+  <div class="hero-geo">
+    <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="gp" x="0" y="0" width="130" height="130" patternUnits="userSpaceOnUse">
+          <polygon points="65,4 124,34 124,96 65,126 6,96 6,34" fill="none" stroke="rgba(201,168,76,0.16)" stroke-width="1"/>
+          <polygon points="65,17 111,42 111,88 65,113 19,88 19,42" fill="none" stroke="rgba(26,95,158,0.1)" stroke-width=".6"/>
+          <circle cx="65" cy="65" r="4" fill="rgba(201,168,76,0.13)"/>
+          <line x1="65" y1="4" x2="65" y2="17" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+          <line x1="124" y1="34" x2="111" y2="42" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+          <line x1="124" y1="96" x2="111" y2="88" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+          <line x1="65" y1="126" x2="65" y2="113" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+          <line x1="6" y1="96" x2="19" y2="88" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+          <line x1="6" y1="34" x2="19" y2="42" stroke="rgba(201,168,76,0.1)" stroke-width=".6"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#gp)"/>
+    </svg>
+  </div>
+  <div class="hero-ov"></div>
+  <div class="hero-stripe"></div>
+  <div class="hero-body">
+    <div class="hero-badge rv">
+      <span class="hero-dot"></span>
+      Live Classes — Enrollments Now Open
+    </div>
+    <h1 class="hero-h1 rv">
+      Start Your Qur'an<br/><em>Journey From Home</em>
+    </h1>
+    <p class="hero-sub rv">1-on-1 classes with certified teachers — wherever you are in the world.</p>
+    <p class="hero-slogan rv">
+      Combining traditional Madrasah scholarship with modern E-Learning —<br/>
+      bringing certified Qur'anic education to every home, worldwide.
+    </p>
+    <div class="hero-btns rv">
+      <a href="#gallery" class="btn btn-gold">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        View Classes
+      </a>
+      <a href="#pricing" class="btn btn-white">
+        Enroll Now
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="hero-stats rv">
+      <div class="s-item"><span class="s-num" data-t="500">0</span><span class="s-suf">+</span><span class="s-lbl">Students</span></div>
+      <div class="s-item"><span class="s-num" data-t="10">0</span><span class="s-suf">+</span><span class="s-lbl">Years</span></div>
+      <div class="s-div"></div>
+      <div class="s-item"><span class="s-num" data-t="98">0</span><span class="s-suf">%</span><span class="s-lbl">Satisfaction</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===================== TRUST BAR ===================== -->
+<section class="trust-bar">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-it rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Certified Teachers</span>
+      </div>
+      <div class="trust-it rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Flexible Scheduling</span>
+      </div>
+      <div class="trust-it rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>1-on-1 Personalised</span>
+      </div>
+    
+      <div class="trust-it rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>10+ Years Excellence</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="about sec">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-vis">
+        <div class="about-frame">
+          <!-- image_3 from your folder -->
+          <img src="image_9.jpg" alt="Darul Marifah Islamic Foundation class" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=700&q=80'"/>
+        </div>
+        <div class="geo-float">
+          <svg viewBox="0 0 80 80" fill="none"><polygon points="40,3 77,22 77,58 40,77 3,58 3,22" stroke="#C9A84C" stroke-width="1.2"/><polygon points="40,13 68,28 68,52 40,67 12,52 12,28" stroke="#C9A84C" stroke-width=".6" opacity=".4"/></svg>
+        </div>
+      </div>
+      <div class="about-txt">
+        <div class="tag rv">Our Foundation</div>
+        <h2 class="h2 rv">Where Tradition Meets<br/><em>Modern Learning</em></h2>
+        <p class="body-p rv">
+          <strong>Darul Marifah Islamic Foundation</strong> was established with a singular vision: to bridge classical Islamic scholarship with the modern learner. We bring authentic Madrasah education directly to your screen, wherever you are.
+        </p>
+        <p class="body-p rv">
+          Founded by <strong>Sheikh Musa Aleem (Imam Al-Oyowy)</strong> — may Allah have mercy on his soul — the Modrosah continues under the leadership of <strong>Khalifa Aleem Musa Aleem</strong>, carrying forward the same mission of preserving and spreading Qur'anic knowledge with excellence and integrity.
+        </p>
+        <div class="chk-list rv">
+          <div class="chk-row"><div class="chk-ico">✓</div><span>All teachers hold verified Ijazah certificates</span></div>
+          <div class="chk-row"><div class="chk-ico">✓</div><span>Curriculum based on traditional Madrasah methods</span></div>
+          <div class="chk-row"><div class="chk-ico">✓</div><span>Monthly progress reports for parents/guardians</span></div>
+          <div class="chk-row"><div class="chk-ico">✓</div><span>Classes 7 days a week across all time zones</span></div>
+          <div class="chk-row"><div class="chk-ico">✓</div><span>Uniform: White &amp; Blue — representing purity &amp; knowledge</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROGRAMME SCHEDULE ===================== -->
+<section id="schedule" class="schedule sec">
+  <div class="schedule-geo"></div>
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Class Timetable</div>
+      <h2 class="h2 lite rv">Our Weekly<br/><em>Programme Schedule</em></h2>
+      <p class="sec-desc lite rv">All sessions are live, online, and led by certified teachers. Times are in West Africa Time (WAT).</p>
+    </div>
+    <div class="sched-grid">
+      <div class="sched-card rv">
+        <div class="sched-ico">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="8" width="36" height="34" rx="4" stroke="#C9A84C" stroke-width="1.5"/><line x1="6" y1="18" x2="42" y2="18" stroke="#C9A84C" stroke-width="1"/><line x1="16" y1="8" x2="16" y2="4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><line x1="32" y1="8" x2="32" y2="4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="sched-day">Monday — Thursday</div>
+        <div class="sched-time">🕓 4:00 PM — 7:00 PM</div>
+        <p class="sched-note">Afternoon session. Open to all students — recitation, Tajweed, and Hifz classes. 3 hours of intensive learning.</p>
+      </div>
+      <div class="sched-card featured rv">
+        <div class="sched-ico">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="#C9A84C" stroke-width="1.5"/><path d="M24 14v10l6 4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><path d="M12 24h4M32 24h4M24 12v-4M24 40v-4" stroke="#C9A84C" stroke-width="1" stroke-linecap="round" opacity=".5"/></svg>
+        </div>
+        <div class="sched-day">Monday — Thursday</div>
+        <div class="sched-time">🌙 8:30 PM — 10:00 PM</div>
+        <p class="sched-note">Night session. Dedicated for adult learners and professionals with daytime commitments. Calm, focused evening learning.</p>
+      </div>
+      <div class="sched-card rv">
+        <div class="sched-ico">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l4 8h9l-7 5 3 9-9-6-9 6 3-9-7-5h9z" stroke="#C9A84C" stroke-width="1.5" stroke-linejoin="round"/><circle cx="24" cy="38" r="4" stroke="#C9A84C" stroke-width="1.2"/></svg>
+        </div>
+        <div class="sched-day">Saturday</div>
+        <div class="sched-time">☀️ 8:30 AM — 12:00 Noon</div>
+        <p class="sched-note">Weekend intensive. 3.5-hour comprehensive session covering all levels. Ideal for students who prefer a concentrated weekly class.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="gallery sec">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">See It Yourself</div>
+      <h2 class="h2 rv">Classes, Students &amp;<br/><em>Our Learning Environment</em></h2>
+      <p class="sec-desc rv">Real glimpses of life at Darul Marifah Islamic Foundation.</p>
+    </div>
+    <div class="gtabs rv">
+      <button class="gtab on" data-tab="photos">📷 Photos</button>
+      <button class="gtab" data-tab="videos">▶ Videos</button>
+    </div>
+
+    <!-- PHOTO GRID — uses your local images with online fallback -->
+    <div class="photo-grid" id="photoGrid">
+      <div class="g-item rv" data-idx="0" data-cap="Darul Marifah Islamic Foundation — class in session">
+        <img src="image_1.jpg" alt="Class session" loading="lazy"
+             onerror="this.parentElement.classList.add('no-img');this.style.display='none'"/>
+        <div class="img-label">image_1.jpg — place your photo here</div>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="1" data-cap="Tajweed class with certified teacher">
+        <img src="image_2.jpg" alt="Tajweed class" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="2" data-cap="Students in their white and blue uniform">
+        <img src="image_3.jpg" alt="Students in uniform" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1529390079861-591de354faf5?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="3" data-cap="The Holy Qur'an — foundation of our learning">
+        <img src="image_4.jpg" alt="Quran" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1578070181910-f1e514afdd08?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="4" data-cap="Kids Qur'an class — building love from an early age">
+        <img src="image_5.jpg" alt="Kids class" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_6.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_7.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_8.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_9.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_10.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_11.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_12.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_13.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_14.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+      <div class="g-item rv" data-idx="5" data-cap="Night session — dedicated adult learning programme">
+        <img src="image_15.jpg" alt="Night session" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1564767609090-1c5fb97b70ec?w=700&q=80'"/>
+        <div class="g-ov"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span>Expand</span></div>
+      </div>
+    </div>
+
+    <!-- VIDEO GRID -->
+    <div class="vid-grid hidden" id="videoGrid">
+      <div class="vid-card rv">
+        <div class="vid-thumb">
+          <img src="image_3.jpg" alt="Tajweed intro video" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=600&q=80'"/>
+          <div class="vid-play"><svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+          <div class="vid-badge">Free Preview</div>
+        </div>
+        <div class="vid-body">
+          <h4>Introduction to Tajweed Rules</h4>
+          <p>A real sample class — see our teachers' clarity and patience.</p>
+          <span class="vid-dur">⏱ 8 min preview</span>
+        </div>
+      </div>
+      <div class="vid-card rv">
+        <div class="vid-thumb">
+          <img src="image_3.jpg" alt="Student story" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80'"/>
+          <div class="vid-play"><svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+          <div class="vid-badge">Student Story</div>
+        </div>
+        <div class="vid-body">
+          <h4>Student Recitation After 3 Months</h4>
+          <p>Remarkable improvement from a student who started from zero.</p>
+          <span class="vid-dur">⏱ 5 min</span>
+        </div>
+      </div>
+      <div class="vid-card rv">
+        <div class="vid-thumb">
+          <img src="image_3.jpg" alt="Kids class video" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1578070181910-f1e514afdd08?w=600&q=80'"/>
+          <div class="vid-play"><svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+          <div class="vid-badge">Kids Programme</div>
+        </div>
+        <div class="vid-body">
+          <h4>Kids Qur'an Class in Action</h4>
+          <p>See how we keep young learners engaged and making fast progress.</p>
+          <span class="vid-dur">⏱ 6 min preview</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COURSES ===================== -->
+<section id="courses" class="courses sec">
+  <div class="courses-geo"></div>
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">What We Offer</div>
+      <h2 class="h2 lite rv">Our Courses</h2>
+      <p class="sec-desc lite rv">Structured programmes for every level — from absolute beginner to advanced Hifz.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="c-card rv">
+        <div class="c-ico">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="19" stroke="#C9A84C" stroke-width="1.5"/><path d="M17 24c0-3.9 3.1-7 7-7s7 3.1 7 7-3.1 7-7 7" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="24" r="2.5" fill="#C9A84C"/></svg>
+        </div>
+        <h3>Ibtidā’iyyah</h3>
+        <p>Strong Foundations for Young Learners.</p>
+        <ul>
+          <li>Literacy and numeracy development</li>
+          <li>Introduction to core subjects (English, Mathematics, Basic Science)</li>
+          <li>Moral and character training</li>
+          <li>Interactive and engaging learning methods</li>
+          <li>Caring and experienced teachers</li>
+        </ul>
+        <a href="#pricing" class="c-link">See Pricing →</a>
+      </div>
+      <div class="c-card pop rv">
+        <div class="pop-tag">Most Popular</div>
+        <div class="c-ico">
+          <svg viewBox="0 0 48 48" fill="none"><polygon points="24,3 45,14 45,34 24,45 3,34 3,14" stroke="#0B1A2E" stroke-width="1.5"/><path d="M16 24h16M24 16v16" stroke="#0B1A2E" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Hidā’iyyah</h3>
+        <p>Prepare students with essential academic skills and discipline for higher learning.</p>
+        <ul>
+          <li>Comprehensive core subjects (English, Mathematics, Basic Science, Social Studies)</li>
+          <li>Development of critical thinking skills</li>
+          <li>Continuous assessment and progress tracking</li>
+          <li>Supportive learning environment</li>
+          <li>Qualified and dedicated teachers</li>
+        </ul>
+        <a href="#pricing" class="c-link">See Pricing →</a>
+      </div>
+      <div class="c-card rv">
+        <div class="c-ico">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="7" y="9" width="34" height="30" rx="3" stroke="#C9A84C" stroke-width="1.5"/><path d="M14 18h20M14 24h20M14 30h12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Hifz Programme</h3>
+        <p>Disciplined memorisation under qualified Huffaz — structured to complete 30 Juz.</p>
+        <ul>
+          <li>Personalised memorisation plan</li>
+          <li>Daily revision system</li>
+          <li>Qualified Hafiz teacher</li>
+          <li>Full 30 Juz completion path</li>
+        </ul>
+        <a href="#pricing" class="c-link">See Pricing →</a>
+      </div>
+      <div class="c-card rv">
+        <div class="c-ico">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 9c-4 0-10 2.6-10 11 0 6 4 10 10 12 6-2 10-6 10-12 0-8.4-6-11-10-11z" stroke="#C9A84C" stroke-width="1.5"/><path d="M24 38v4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="44" r="1.5" fill="#C9A84C"/></svg>
+        </div>
+        <h3>Thanāwiyyah</h3>
+        <p>Equip students with the knowledge and skills needed for exams and future success.</p>
+        <ul>
+          <li>Advanced subject learning (Sciences, Arts, Commercial studies)</li>
+          <li>Intensive exam preparation (WAEC, NECO, etc.)</li>
+          <li>Engaging learning materials</li>
+          <li>Career guidance and mentorship</li>
+          <li>Practical and theoretical learning approach</li>
+          <li>Focus on academic excellence and discipline</li>
+        </ul>
+        <a href="#pricing" class="c-link">See Pricing →</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section id="pricing" class="pricing sec">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Transparent Pricing</div>
+      <h2 class="h2 rv">Affordable Plans for<br/><em>Every Family</em></h2>
+      <p class="sec-desc rv">No hidden fees. Free trial class available. Start your journey today.</p>
+    </div>
+    <div class="price-grid">
+      <div class="p-card rv">
+        <div class="p-top">
+          <h3>Starter</h3>
+          <p>3 classes per week</p>
+        </div>
+        <div class="p-amount">
+          <span class="p-cur">₦</span><span class="p-amt">15,000</span><span class="p-per">/month</span>
+        </div>
+        <ul class="p-list">
+          <li class="y">1-on-1 live sessions</li>
+          <li class="y">Qur'an Recitation course</li>
+          <li class="y">3 × 30 min classes/week</li>
+          <li class="y">Monthly progress report</li>
+          <li class="y">WhatsApp teacher access</li>
+          <li class="n">Tajweed certification</li>
+          <li class="n">Hifz programme</li>
+        </ul>
+        <a href="#payment" class="btn btn-navy btn-full">Pay Now</a>
+      </div>
+      <div class="p-card pop rv">
+        <div class="p-pop-tag">Best Value</div>
+        <div class="p-top">
+          <h3>Standard</h3>
+          <p>5 classes per week</p>
+        </div>
+        <div class="p-amount">
+          <span class="p-cur">₦</span><span class="p-amt">25,000</span><span class="p-per">/month</span>
+        </div>
+        <ul class="p-list">
+          <li class="y">1-on-1 live sessions</li>
+          <li class="y">Any course of your choice</li>
+          <li class="y">5 × 45 min classes/week</li>
+          <li class="y">Weekly progress report</li>
+          <li class="y">WhatsApp teacher access</li>
+          <li class="y">Tajweed certification path</li>
+          <li class="n">Hifz programme</li>
+        </ul>
+        <a href="#payment" class="btn btn-gold btn-full">Pay Now</a>
+      </div>
+      <div class="p-card rv">
+        <div class="p-top">
+          <h3>Premium</h3>
+          <p>Daily classes</p>
+        </div>
+        <div class="p-amount">
+          <span class="p-cur">₦</span><span class="p-amt">40,000</span><span class="p-per">/month</span>
+        </div>
+        <ul class="p-list">
+          <li class="y">1-on-1 live sessions</li>
+          <li class="y">All courses included</li>
+          <li class="y">Daily 1-hour classes</li>
+          <li class="y">Daily progress feedback</li>
+          <li class="y">Direct teacher WhatsApp</li>
+          <li class="y">Tajweed + Ijazah path</li>
+          <li class="y">Full Hifz programme</li>
+        </ul>
+        <a href="#payment" class="btn btn-navy btn-full">Pay Now</a>
+      </div>
+    </div>
+    <p class="price-note rv">🎁 <strong>Free trial class available</strong> — WhatsApp us before enrolling. International students contact us for USD/GBP pricing.</p>
+  </div>
+</section>
+
+<!-- ===================== PAYMENT ===================== -->
+<section id="payment" class="payment sec">
+  <div class="pay-geo"></div>
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Simple & Secure</div>
+      <h2 class="h2 lite rv">How to Complete<br/><em>Your Enrolment</em></h2>
+      <p class="sec-desc lite rv">Three easy steps — done in minutes.</p>
+    </div>
+    <div class="steps-row rv">
+      <div class="step-box">
+        <div class="step-n">01</div>
+        <h4>Transfer Payment</h4>
+        <p>Send your chosen plan amount to our bank account using your full name as narration.</p>
+      </div>
+      <div class="step-arr">→</div>
+      <div class="step-box">
+        <div class="step-n">02</div>
+        <h4>Click "I Have Paid"</h4>
+        <p>Scroll down and submit the form with your details and payment screenshot.</p>
+      </div>
+      <div class="step-arr">→</div>
+      <div class="step-box">
+        <div class="step-n">03</div>
+        <h4>We Confirm &amp; Schedule</h4>
+        <p>We verify and WhatsApp you your class schedule within 24 hours.</p>
+      </div>
+    </div>
+
+    <!-- BANK DETAILS -->
+    <div class="bank-box rv">
+      <div class="bank-top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        <span>Bank Transfer Details</span>
+      </div>
+      <div class="bank-rows">
+        <div class="b-row">
+          <span class="b-lbl">Account Name</span>
+          <span class="b-val">Aleem Musa Aleem</span>
+        </div>
+        <div class="b-row">
+          <span class="b-lbl">Bank Name</span>
+          <span class="b-val">UBA</span>
+        </div>
+        <div class="b-row">
+          <span class="b-lbl">Account Number</span>
+          <div class="b-num-wrap">
+            <span class="b-val b-acct" id="acctNum">2234726013</span>
+            <button class="copy-btn" id="copyBtn" onclick="copyAcct()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyTxt">Copy</span>
+            </button>
+          </div>
+        </div>
+        <div class="bank-rows">
+        <div class="b-row">
+          <span class="b-lbl">Account Name</span>
+          <span class="b-val">Aleem Musa Aleem</span>
+        </div>
+        <div class="b-row">
+          <span class="b-lbl">Bank Name</span>
+          <span class="b-val">OPAY</span>
+        </div>
+        <div class="b-row">
+          <span class="b-lbl">Account Number</span>
+          <div class="b-num-wrap">
+            <span class="b-val b-acct" id="acctNum">9027992895</span>
+            <button class="copy-btn" id="copyBtn" onclick="copyAcct()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyTxt">Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="bank-note">⚠️ Include your <strong>full name</strong> as the transfer narration so we can identify your payment.</div>
+      <a href="#confirm" class="btn btn-gold paid-btn">✅ I Have Paid — Submit Proof Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONFIRM FORM ===================== -->
+<section id="confirm" class="confirm sec">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Last Step</div>
+      <h2 class="h2 rv">Submit Your<br/><em>Payment Proof</em></h2>
+      <p class="sec-desc rv">Fill your details and upload your screenshot to complete enrolment.</p>
+    </div>
+    <div class="form-box rv">
+      <!-- SUCCESS (hidden by default) -->
+      <div class="f-success hidden" id="fSuccess">
+        <div class="f-success-ico">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" stroke="#C9A84C" stroke-width="2"/><polyline points="20,32 28,40 44,24" stroke="#C9A84C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Jazakallahu Khayran! 🌙</h3>
+        <p>Your payment proof has been received. Our team will verify and contact you via WhatsApp within <strong>24 hours</strong> with your class schedule.</p>
+        <p class="dua">May Allah make your Qur'anic journey blessed and easy. آمين</p>
+      </div>
+      <form id="payForm" novalidate>
+        <div class="f-row">
+          <div class="fg"><label>Full Name *</label><input type="text" id="fName" placeholder="e.g. Aisha Abdullahi"/><span class="ferr" id="fNameE"></span></div>
+          <div class="fg"><label>Email Address *</label><input type="email" id="fEmail" placeholder="e.g. aisha@gmail.com"/><span class="ferr" id="fEmailE"></span></div>
+        </div>
+        <div class="f-row">
+          <div class="fg"><label>WhatsApp Number *</label><input type="tel" id="fPhone" placeholder="e.g. +234 801 234 5678"/><span class="ferr" id="fPhoneE"></span></div>
+          <div class="fg">
+            <label>Course &amp; Plan *</label>
+            <select id="fCourse">
+              <option value="">Select a course...</option>
+              <option>Qur'an Recitation — Starter (₦15,000)</option>
+              <option>Qur'an Recitation — Standard (₦25,000)</option>
+              <option>Tajweed Mastery — Standard (₦25,000)</option>
+              <option>Tajweed Mastery — Premium (₦40,000)</option>
+              <option>Hifz Programme — Premium (₦40,000)</option>
+              <option>Kids Classes — Starter (₦15,000)</option>
+              <option>Kids Classes — Standard (₦25,000)</option>
+            </select>
+            <span class="ferr" id="fCourseE"></span>
+          </div>
+        </div>
+        <div class="fg"><label>Amount Paid (₦) *</label><input type="number" id="fAmount" placeholder="e.g. 25000"/><span class="ferr" id="fAmountE"></span></div>
+        <div class="fg">
+          <label>Payment Screenshot *</label>
+          <div class="upload-zone" id="upZone">
+            <input type="file" id="fFile" accept="image/*,.pdf"/>
+            <div class="up-ui" id="upUI">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              <span>Click to upload or drag &amp; drop</span>
+              <small>PNG, JPG or PDF · Max 5MB</small>
+            </div>
+            <div class="up-done hidden" id="upDone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span id="upName">File selected</span>
+            </div>
+          </div>
+          <span class="ferr" id="fFileE"></span>
+        </div>
+        <div class="fg"><label>Additional Notes (optional)</label><textarea id="fNotes" rows="3" placeholder="Any message for our team..."></textarea></div>
+        <button type="submit" class="btn btn-gold sub-btn" id="subBtn">
+          <span id="subTxt">Submit Payment Proof</span>
+          <div class="spin hidden" id="subSpin"></div>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testi" class="testi sec">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Real Students, Real Results</div>
+      <h2 class="h2 rv">What Our Families<br/><em>Are Saying</em></h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card rv">
+        <div class="stars">★★★★★</div>
+        <p>"My daughter started with zero knowledge and within 6 months she was reading the Qur'an fluently. The teacher is incredibly patient. Darul Marifah is a true blessing."</p>
+        <div class="t-auth">
+          <div class="t-av">FA</div>
+          <div><strong>Fatima Al-Amin</strong><span>Lagos, Nigeria — Kids Programme</span></div>
+        </div>
+      </div>
+      <div class="t-card dk rv">
+        <div class="stars">★★★★★</div>
+        <p>"I've searched for authentic Tajweed classes for years. Darul Marifah gave me exactly that — certified teacher, structured lessons, real improvement. Alhamdulillah."</p>
+        <div class="t-auth">
+          <div class="t-av">AM</div>
+          <div><strong>AbdulRahman Musa</strong><span>Manchester, UK — Tajweed Mastery</span></div>
+        </div>
+      </div>
+      <div class="t-card blue-av rv">
+        <div class="stars">★★★★★</div>
+        <p>"Living in Canada made it hard to find qualified Islamic teachers. Darul Marifah solved that completely. My son is in his 3rd Juz of Hifz. We are so grateful."</p>
+        <div class="t-auth">
+          <div class="t-av">KI</div>
+          <div><strong>Khadijah Ibrahim</strong><span>Toronto, Canada — Hifz Programme</span></div>
+        </div>
+      </div>
+      <div class="t-card rv">
+        <div class="stars">★★★★★</div>
+        <p>"The Saturday class is perfect for me — I work all week and this 3.5-hour intensive is exactly what I needed. My teacher is excellent and very encouraging."</p>
+        <div class="t-auth">
+          <div class="t-av">YB</div>
+          <div><strong>Yusuf Bello</strong><span>Abuja, Nigeria — Saturday Programme</span></div>
+        </div>
+      </div>
+      <div class="t-card rv">
+        <div class="stars">★★★★★</div>
+        <p>"I started at age 45 with no background at all. My teacher was so patient. Today I read full pages of the Qur'an correctly. It is truly never too late!"</p>
+        <div class="t-auth">
+          <div class="t-av">ZH</div>
+          <div><strong>Zainab Hassan</strong><span>Dubai, UAE — Night Session</span></div>
+        </div>
+      </div>
+      <div class="t-card dk rv">
+        <div class="stars">★★★★★</div>
+        <p>"Darul Marifah is not just an online class — it's a full institution. Structure, accountability and genuine care. Highly recommended for every Muslim family."</p>
+        <div class="t-auth">
+          <div class="t-av">OU</div>
+          <div><strong>Omar Usman</strong><span>Kano, Nigeria — Premium Plan</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEADERSHIP ===================== -->
+<section id="leaders" class="leaders sec">
+  <div class="leaders-geo"></div>
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Our Leadership</div>
+      <h2 class="h2 lite rv">The Scholars Behind<br/><em>Darul Marifah</em></h2>
+    </div>
+    <div class="ldr-grid">
+      <div class="ldr-card rv">
+        <div class="ldr-medal">
+          <svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="14" stroke="#C9A84C" stroke-width="1.5"/><path d="M18 10l2.4 4.9 5.4.8-3.9 3.8.9 5.4L18 22.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z" stroke="#C9A84C" stroke-width="1" fill="rgba(201,168,76,0.12)"/></svg>
+        </div>
+        <h3>Sheikh Musa Aleem</h3>
+        <div class="ldr-title">Founder · Imam Al-Oyowy</div>
+        <p>The visionary founder of Darul Marifah Islamic Foundation who established this institution on the principles of authentic Islamic scholarship and dedication to spreading Qur'anic knowledge. May Allah shower His mercy upon him.</p>
+        <span class="ldr-rip">رَحِمَهُ اللَّه · May Allah Have Mercy On His Soul</span>
+      </div>
+      <div class="ldr-card rv">
+        <div class="ldr-medal">
+          <svg viewBox="0 0 36 36" fill="none"><polygon points="18,3 33,10.5 33,25.5 18,33 3,25.5 3,10.5" stroke="#C9A84C" stroke-width="1.5"/><circle cx="18" cy="18" r="5" stroke="#C9A84C" stroke-width="1" fill="rgba(201,168,76,0.1)"/></svg>
+        </div>
+        <h3>Ustaz Aleem Musa Aleem</h3>
+        <div class="ldr-title">Current Khalifa · Acting Director</div>
+        <p>Continuing the noble legacy of the founder, Khalifa Aleem Musa Aleem leads Darul Marifah with the same commitment to excellence in Qur'anic education, upholding the standards of traditional Madrasah scholarship while embracing modern e-learning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="contact sec">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div class="tag rv">Find Us</div>
+      <h2 class="h2 rv">Contact &amp;<br/><em>Location</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info rv">
+        <h3>Darul Marifah Islamic Foundation</h3>
+        <div class="c-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="c-item-text">
+            <strong>Lagos Campus Address</strong>
+            <span>2A Awolowo Street, R/About Lagos Annex<br/>Darul Marifat Street, Lagos</span>
+          </div>
+        </div>
+        <div class="c-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="c-item-text">
+            <strong>Oyo State Campus Address</strong>
+            <span>Near Obada Owini, Oyo State</span>
+          </div>
+        </div>
+        <div class="c-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 17z"/></svg>
+          <div class="c-item-text">
+            <strong>Phone / WhatsApp</strong>
+            <span>
+              <a href="tel:08023879405" style="color:inherit">08023879405</a><br/>
+              <a href="tel:09027992895" style="color:inherit">09027992895</a>
+            </span>
+          </div>
+        </div>
+        <div class="c-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><polyline points="3,10 12,14 21,10"/></svg>
+          <div class="c-item-text">
+            <strong>Email</strong>
+            <span>info@darulmarifah.org</span>
+          </div>
+        </div>
+        <div class="c-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div class="c-item-text">
+            <strong>Class Schedule (WAT)</strong>
+            <span>Mon–Thu: 4:00 PM–7:00 PM &amp; 8:30 PM–10:00 PM<br/>Saturday: 8:30 AM–12:00 Noon</span>
+          </div>
+        </div>
+      </div>
+      <div class="map-placeholder rv">
+        <div class="map-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <strong>Darul Marifah Islamic Foundation</strong>
+          <p>2A Awolowo Street, R/About Lagos Annex<br/>Darul Marifat Street, Lagos<br/>Also: Near Obada Owini, Oyo State</p>
+          <br/>
+          <a href="https://maps.google.com?q=2A+Awolowo+Street+Lagos" target="_blank" rel="noopener"
+             style="display:inline-block;margin-top:12px;padding:10px 20px;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);color:var(--gold);border-radius:6px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase">
+            Open in Google Maps →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="final-cta">
+  <div class="cta-geo"></div>
+  <div class="cta-stripe"></div>
+  <div class="wrap">
+    <div class="cta-inner rv">
+      <div class="cta-ar">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</div>
+      <p class="cta-tr">"And recite the Qur'an with measured recitation." — Surah Al-Muzzammil 73:4</p>
+      <h2>Start Today From Your Home</h2>
+      <p class="cta-sub">Join hundreds of students worldwide already learning with Darul Marifah Islamic Foundation. Mon–Thu & Saturday — live, certified, authentic.</p>
+      <div class="cta-btns">
+        <a href="#pricing" class="btn btn-gold btn-lg">Choose Your Plan</a>
+        <a href="#gallery" class="btn btn-white btn-lg">View Classes First</a>
+        <a href="https://wa.me/2348023879405?text=Hello%2C%20I%20would%20like%20to%20enrol%20at%20Darul%20Marifah%20Islamic%20Foundation."
+           target="_blank" rel="noopener" class="btn btn-blue btn-lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.535 5.858L.057 23.704l5.988-1.453A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.698-.504-5.254-1.385l-.376-.222-3.554.862.902-3.468-.245-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <div class="f-brand-logo">
+          <span class="f-ar">دار المعرفة</span>
+          <span class="f-en">Darul Marifah Islamic Foundation</span>
+        </div>
+        <p>Combining traditional Madrasah scholarship with modern E-Learning — bringing certified Qur'anic education to every home, worldwide.</p>
+        <div class="f-uniform">
+          <div class="u-white"></div>
+          <div class="u-blue"></div>
+          <span style="font-size:.72rem;color:rgba(255,255,255,.28);margin-left:6px">Uniform: White &amp; Blue</span>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="#courses">Qur'an Recitation</a></li>
+          <li><a href="#courses">Tajweed Mastery</a></li>
+          <li><a href="#courses">Hifz Programme</a></li>
+          <li><a href="#courses">Kids Classes</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#payment">Enrol Now</a></li>
+          <li><a href="#leaders">Leadership</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>📱 08023879405</li>
+          <li>📱 09027992895</li>
+          <li>📧 info@darulmarifah.org</li>
+          <li>📍 2A Awolowo St, Lagos</li>
+          <li>📍 Near Obada Owini, Oyo</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <p>&copy; 2024 Darul Marifah Islamic Foundation · Founded by Sheikh Musa Aleem (Imam Al-Oyowy) رَحِمَهُ اللَّه · Led by Khalifa Aleem Musa Aleem</p>
+      <p class="f-dua">رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge."</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== FLOATING WHATSAPP ===================== -->
+<a href="https://wa.me/2348023879405?text=Hello%2C%20I%20have%20made%20payment%20to%20Darul%20Marifah%20Islamic%20Foundation%20and%20would%20like%20to%20confirm%20my%20enrolment."
+   class="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <div class="wa-ring"></div>
+  <svg viewBox="0 0 32 32" fill="white">
+    <path d="M16 1C7.716 1 1 7.716 1 16c0 2.628.658 5.1 1.816 7.265L1.1 30.9l7.856-1.687A14.924 14.924 0 0 0 16 31c8.284 0 15-6.716 15-15S24.284 1 16 1zm7.563 21.019c-.312.876-1.544 1.604-2.525 1.815-.672.143-1.549.257-4.502-.968-3.776-1.553-6.21-5.395-6.398-5.643-.18-.247-1.513-2.014-1.513-3.84S9.42 11.1 9.794 10.697c.312-.336.688-.421.917-.421.228 0 .457.002.656.012.21.01.492-.08.77.588.287.687.975 2.373 1.061 2.547.086.173.143.377.028.603-.108.233-.162.377-.323.58-.162.203-.34.453-.487.608-.162.172-.33.358-.142.703.187.344.833 1.373 1.787 2.222 1.228 1.094 2.263 1.432 2.607 1.592.344.161.546.135.748-.082.204-.217.872-.99 1.105-1.33.232-.34.464-.284.784-.172.319.113 2.024.955 2.368 1.128.344.173.573.258.657.4.085.142.085.817-.226 1.693z"/>
+  </svg>
+  <span class="wa-tip">Chat on WhatsApp</span>
+</a>
+
+<!-- ===================== JAVASCRIPT ===================== -->
+<script>
+// ===== LOADER =====
+(function(){
+  const loader=document.getElementById('loader');
+  const fill=document.getElementById('ldFill');
+  let p=0;
+  document.body.style.overflow='hidden';
+  const iv=setInterval(()=>{
+    p+=Math.random()*20+6;
+    if(p>=100){p=100;clearInterval(iv);setTimeout(()=>{loader.classList.add('hide');document.body.style.overflow='';startCounters();},280);}
+    fill.style.width=p+'%';
+  },75);
+})();
+
+// ===== NAVBAR SCROLL =====
+(function(){
+  const nb=document.getElementById('navbar');
+  window.addEventListener('scroll',()=>nb.classList.toggle('stuck',window.scrollY>55),{passive:true});
+})();
+
+// ===== HAMBURGER =====
+(function(){
+  const btn=document.getElementById('hbg');
+  const menu=document.getElementById('mobMenu');
+  btn.addEventListener('click',()=>{btn.classList.toggle('on');menu.classList.toggle('on');});
+  document.querySelectorAll('.mob-a').forEach(a=>a.addEventListener('click',()=>{btn.classList.remove('on');menu.classList.remove('on');}));
+})();
+
+// ===== SCROLL REVEAL =====
+(function(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});
+  },{threshold:0.1});
+  document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+})();
+
+// ===== STAT COUNTERS =====
+function startCounters(){
+  document.querySelectorAll('.s-num[data-t]').forEach(el=>{
+    const target=+el.getAttribute('data-t');
+    const dur=1600;
+    const step=target/(dur/16);
+    let cur=0;
+    const iv=setInterval(()=>{
+      cur+=step;
+      if(cur>=target){cur=target;clearInterval(iv);}
+      el.textContent=Math.floor(cur).toLocaleString();
+    },16);
+  });
+}
+
+// ===== GALLERY TABS =====
+(function(){
+  document.querySelectorAll('.gtab').forEach(tab=>{
+    tab.addEventListener('click',()=>{
+      document.querySelectorAll('.gtab').forEach(t=>t.classList.remove('on'));
+      tab.classList.add('on');
+      const which=tab.getAttribute('data-tab');
+      document.getElementById('photoGrid').classList.toggle('hidden',which!=='photos');
+      document.getElementById('videoGrid').classList.toggle('hidden',which!=='videos');
+    });
+  });
+})();
+
+// ===== LIGHTBOX =====
+(function(){
+  const lb=document.getElementById('lightbox');
+  const img=document.getElementById('lbImg');
+  const cap=document.getElementById('lbCap');
+  const items=document.querySelectorAll('.g-item');
+  let idx=0;
+  const data=[];
+  items.forEach(it=>{
+    const im=it.querySelector('img');
+    data.push({src:im?im.src:'',cap:it.getAttribute('data-cap')||''});
+  });
+  function open(i){idx=i;img.src=data[i].src;cap.textContent=data[i].cap;lb.classList.add('on');document.body.style.overflow='hidden';}
+  function close(){lb.classList.remove('on');document.body.style.overflow='';}
+  function nav(d){idx=(idx+d+data.length)%data.length;img.style.opacity='0';setTimeout(()=>{img.src=data[idx].src;cap.textContent=data[idx].cap;img.style.opacity='1';},140);}
+  img.style.transition='opacity .14s ease';
+  items.forEach((it,i)=>it.addEventListener('click',()=>open(i)));
+  document.getElementById('lbClose').addEventListener('click',close);
+  document.getElementById('lbPrev').addEventListener('click',()=>nav(-1));
+  document.getElementById('lbNext').addEventListener('click',()=>nav(1));
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')nav(-1);
+    if(e.key==='ArrowRight')nav(1);
+  });
+})();
+
+// ===== COPY ACCOUNT =====
+function copyAcct(){
+  const num=document.getElementById('acctNum').textContent.trim();
+  const btn=document.getElementById('copyBtn');
+  const txt=document.getElementById('copyTxt');
+  navigator.clipboard.writeText(num).catch(()=>{
+    const el=document.createElement('textarea');el.value=num;document.body.appendChild(el);el.select();document.execCommand('copy');document.body.removeChild(el);
+  });
+  btn.classList.add('done');txt.textContent='Copied!';
+  setTimeout(()=>{btn.classList.remove('done');txt.textContent='Copy';},2500);
+}
+
+// ===== FILE UPLOAD =====
+(function(){
+  const zone=document.getElementById('upZone');
+  const inp=document.getElementById('fFile');
+  const ui=document.getElementById('upUI');
+  const done=document.getElementById('upDone');
+  const nm=document.getElementById('upName');
+  if(!zone)return;
+  function handle(f){if(!f)return;ui.classList.add('hidden');done.classList.remove('hidden');nm.textContent=f.name;}
+  inp.addEventListener('change',()=>handle(inp.files[0]));
+  zone.addEventListener('dragover',e=>{e.preventDefault();zone.classList.add('drag');});
+  zone.addEventListener('dragleave',()=>zone.classList.remove('drag'));
+  zone.addEventListener('drop',e=>{
+    e.preventDefault();zone.classList.remove('drag');
+    const f=e.dataTransfer.files[0];
+    if(f){try{const dt=new DataTransfer();dt.items.add(f);inp.files=dt.files;}catch(err){}handle(f);}
+  });
+})();
+
+// ===== VIDEO CARDS =====
+(function(){
+  document.querySelectorAll('.vid-card').forEach(c=>{
+    c.addEventListener('click',()=>{
+      const t=c.querySelector('h4').textContent;
+      alert('🎬 "'+t+'"\n\nContact us on WhatsApp to receive the full video preview link.\n\n📱 08023879405\n📱 09027992895');
+    });
+  });
+})();
+
+// ===== PAYMENT FORM VALIDATION =====
+(function(){
+  const form=document.getElementById('payForm');
+  const success=document.getElementById('fSuccess');
+  if(!form)return;
+  function clr(id,eid){const f=document.getElementById(id);const e=document.getElementById(eid);if(f)f.classList.remove('err');if(e)e.textContent='';}
+  function err(id,eid,msg){const f=document.getElementById(id);const e=document.getElementById(eid);if(f)f.classList.add('err');if(e)e.textContent=msg;return false;}
+  ['fName','fEmail','fPhone','fCourse','fAmount'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el){el.addEventListener('input',()=>clr(id,id+'E'));el.addEventListener('change',()=>clr(id,id+'E'));}
+  });
+  function validate(){
+    let ok=true;
+    const n=document.getElementById('fName').value.trim();clr('fName','fNameE');
+    if(!n||n.length<2){err('fName','fNameE','Please enter your full name.');ok=false;}
+    const em=document.getElementById('fEmail').value.trim();clr('fEmail','fEmailE');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err('fEmail','fEmailE','Please enter a valid email.');ok=false;}
+    const ph=document.getElementById('fPhone').value.trim();clr('fPhone','fPhoneE');
+    if(!ph||ph.length<7){err('fPhone','fPhoneE','Please enter your WhatsApp number.');ok=false;}
+    const cr=document.getElementById('fCourse').value;clr('fCourse','fCourseE');
+    if(!cr){err('fCourse','fCourseE','Please select a course.');ok=false;}
+    const am=document.getElementById('fAmount').value;clr('fAmount','fAmountE');
+    if(!am||+am<1000){err('fAmount','fAmountE','Please enter the amount paid.');ok=false;}
+    const fi=document.getElementById('fFile');const fe=document.getElementById('fFileE');if(fe)fe.textContent='';
+    if(!fi.files||fi.files.length===0){if(fe)fe.textContent='Please upload your payment screenshot.';ok=false;}
+    else if(fi.files[0].size>5*1024*1024){if(fe)fe.textContent='File must be under 5MB.';ok=false;}
+    return ok;
+  }
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!validate())return;
+    const btn=document.getElementById('subBtn');
+    const txt=document.getElementById('subTxt');
+    const spin=document.getElementById('subSpin');
+    btn.disabled=true;txt.textContent='Submitting...';spin.classList.remove('hidden');
+    setTimeout(()=>{
+      form.classList.add('hidden');
+      success.classList.remove('hidden');
+      success.scrollIntoView({behavior:'smooth',block:'center'});
+    },2200);
+  });
+})();
+
+// ===== ACTIVE NAV HIGHLIGHT =====
+(function(){
+  const sections=document.querySelectorAll('section[id]');
+  const links=document.querySelectorAll('.nav-ul a');
+  window.addEventListener('scroll',()=>{
+    let cur='';
+    sections.forEach(s=>{if(window.scrollY>=s.offsetTop-90)cur=s.id;});
+    links.forEach(l=>{
+      l.style.color=l.getAttribute('href')==='#'+cur?'var(--gold)':'';
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
